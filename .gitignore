@@ -1,2 +1,31 @@
+# VS Code workspace/editor artifacts
+*.code-workspace
+.vscode/
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+
+# Base game install is local-only
 /install/
-/install-rtx/
+
+# Ignore runtime tree by default, then include configuration we want in git
+/install-rtx/**
+!/install-rtx/
+!/install-rtx/*.ini
+!/install-rtx/*.conf
+!/install-rtx/.trex/
+!/install-rtx/.trex/*.conf
+
+# Keep runtime outputs and diagnostics out of git
+/install-rtx/diagnostics/
+/install-rtx/rtx-remix/logs/
+/install-rtx/rtx-remix/captures/
+/install-rtx/**/*.dmp
+/install-rtx/**/*.pdb
+/install-rtx/**/*.dll
+/install-rtx/**/*.exe
+/install-rtx/**/*.o
+/install-rtx/**/*.dxvk-cache
+/install-rtx/**/metrics.txt
+/install-rtx/**/nrc_session_log.txt
