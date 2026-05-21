@@ -1,0 +1,6 @@
+[submodule "dxvk-remix"]
+	path = dxvk-remix
+	url = https://github.com/kfhammond/dxvk-remix.git
+[submodule "dxwrapper"]
+	path = dxwrapper
+	url = https://github.com/kfhammond/dxwrapper.git
